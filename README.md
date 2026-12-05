@@ -41,7 +41,7 @@ The Python collection script was designed to retrieve information using Steam Ap
 
 The following screenshot shows the actual output from the Python collection script.
 
-![Python data collection screenshot](screenshot/python_data_collection.png)
+![Python data collection screenshot](screenshots/python_data_collection.png)
 
 The retrieved records were saved in `steam_games_full.csv` for further processing.
 
