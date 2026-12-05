@@ -37,24 +37,11 @@ I started with a publicly available Steam games dataset from Kaggle. After narro
 
 The Python collection script was designed to retrieve information using Steam App IDs and save the collected records into a CSV file.
 
-### Python Collection Results
-
-The collection process attempted to retrieve information for 4,350 games.
-
-| Metric                 |                      Result |
-| ---------------------- | --------------------------: |
-| Games attempted        |                       4,350 |
-| Successfully retrieved |                       4,295 |
-| Failed requests        |                          55 |
-| Success rate           |                      98.74% |
-| Failure rate           |                       1.26% |
-| Execution time         | Approximately 263.9 minutes |
-
 ### Data Collection Evidence
 
 The following screenshot shows the actual output from the Python collection script.
 
-
+![Python data collection screenshot](screenshot/python_data_collection.png)
 
 The retrieved records were saved in `steam_games_full.csv` for further processing.
 
@@ -67,7 +54,7 @@ The analysis focuses on:
 - Games with at least 50 Steam recommendations.
 - Games with prices available in USD, alongside free games.
 
-Approximately 4,396 records were collected from the Steam Store API. Following data cleaning and the removal of games with non-USD currencies, 4,271 games remained in the final analysis dataset.
+A total of **4,395 records** were collected from the Steam Store API. Following data cleaning and the removal of games with non-USD currencies, 4,271 games remained in the final analysis dataset.
 
 The dataset is a filtered sample of the Steam market, not a representation of every 2D game available on the platform.
 
@@ -425,8 +412,8 @@ The repository contains the following project materials:
 | `SQL/data_cleaning.sql`               | SQL cleaning and validation queries            |
 | `SQL/preparing_data_for_analysis.sql` | Creation and preparation of the analysis table |
 | `SQL/analysis.sql`                    | SQL queries covering the 11 research questions |
-| `images/python_data_collection.png`   | Screenshot of the Python collection results    |
-| `appid.csv`                           | Steam App ID list(Filtered)                    |
+| `screenshot/python_data_collection.png` | Screenshot of the Python collection process |
+| `appid.csv`                           | Steam App ID list (Filtered)                   |
 | `steam_games_full.csv`                | Collected Steam game data                      |
 
 ## 12. Conclusion
